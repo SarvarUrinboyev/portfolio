@@ -26,4 +26,6 @@ Live site: **https://sarvarurinboyev.github.io/portfolio/**
 
 This repository intentionally contains no production credentials, customer data, private repository links, internal endpoints, or deployment secrets.
 
+Every push runs a dependency-free validator that checks required files, local asset references, forbidden development URLs, and common credential patterns.
+
 © 2026 Sarvar Urinboyev. Portfolio content is provided for professional evaluation.
