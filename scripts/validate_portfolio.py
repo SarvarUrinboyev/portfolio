@@ -9,7 +9,18 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parents[1]
-REQUIRED_FILES = ("index.html", "styles.css", "script.js", "README.md", "SECURITY.md", "LICENSE")
+REQUIRED_FILES = (
+    "index.html",
+    "themes.html",
+    "assets/css/base.css",
+    "assets/css/themes.css",
+    "assets/js/content.js",
+    "assets/js/render.js",
+    "assets/js/app.js",
+    "README.md",
+    "SECURITY.md",
+    "LICENSE",
+)
 FORBIDDEN_TEXT = (
     "localhost",
     "127.0.0.1",

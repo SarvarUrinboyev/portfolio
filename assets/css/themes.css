@@ -1,0 +1,123 @@
+/* ============================================================================
+   THEMES  —  5 CSS-variable sets over identical markup.
+   Switching [data-theme] on <html> recolours base, surfaces, accents, shadows
+   and the hero/visual colours. Green is reserved as the LIVE/verified semantic
+   (--live) and never floods the non-green themes.
+
+   Two-tier accent model for WCAG AA:
+     --accent      bright brand colour — fills, borders, glows, icons, large text
+     --accent-ink  contrast-safe (≥4.5:1 on bg) — small text + solid buttons
+   (on dark themes the bright colour is already AA on the dark bg, so ink≈accent)
+   ========================================================================== */
+
+/* core panel wrapper (theme 1 puts the core on a dark graphite panel) */
+.core { background: var(--core-panel-bg, transparent); border: var(--core-panel-border, 0); border-radius: var(--radius-xl); padding: var(--core-panel-pad, 0); }
+
+/* ---------------------------------------------------------------------------
+   THEME 1 — IVORY + GREEN  (warm ivory base · dark graphite hero panel · green)
+   --------------------------------------------------------------------------- */
+[data-theme="t1"] {
+  --bg: #f4f1e9; --surface: #fbfaf5; --surface-2: #efece1; --rail-bg: rgba(251,250,245,.82);
+  --text: #1c211b; --text-2: #525a4f; --text-3: #5f685a;
+  --border: #e3ddcd; --border-2: #d0c8b4;
+  --accent: #3fae73; --accent-2: #2f8d5b; --accent-contrast: #ffffff;
+  --accent-ink: #157a43; --live-ink: #157a43; --warn-ink: #8a5712; --brand-fg: #0e1b13;
+  --accent-soft: rgba(63,174,115,.12); --accent-soft-border: rgba(63,174,115,.32); --accent-soft-text: #157a43;
+  --live: #2f9e63; --live-soft: rgba(47,158,99,.14); --live-border: rgba(47,158,99,.4);
+  --warn: #b07a22; --warn-soft: rgba(176,122,34,.14); --warn-border: rgba(176,122,34,.4);
+  --code-bg: #1b201a; --code-text: #cfe8d8;
+  --grid-line: #d9d3c2; --art-bg: #f0ede2;
+  --core-panel-bg: #1b201a; --core-panel-border: 1px solid #2a302a; --core-panel-pad: var(--space-3);
+  --core-top: #2c332c; --core-left: #1b201a; --core-right: #242b24; --core-edge: #3fae73; --core-glow-o: .55;
+  --shadow-card: 0 1px 2px rgba(28,33,27,.05), 0 10px 26px rgba(28,33,27,.06);
+  --shadow-lg: 0 24px 56px rgba(28,33,27,.12);
+  --shadow-accent: 0 8px 22px rgba(63,174,115,.28); --shadow-accent-lg: 0 12px 30px rgba(63,174,115,.36);
+}
+[data-theme="t1"] .core .orbit-label { background: #242b24; border-color: #34402f; color: #c6d3bd; }
+
+/* ---------------------------------------------------------------------------
+   THEME 2 — DARK + GREEN  (full dark · neon-green accent · glowing core)
+   --------------------------------------------------------------------------- */
+[data-theme="t2"] {
+  --bg: #0a0f0a; --surface: #101510; --surface-2: #161d16; --rail-bg: rgba(10,15,10,.85);
+  --text: #e8f0e8; --text-2: #a3b4a4; --text-3: #87998a;
+  --border: #1f281f; --border-2: #2c372c;
+  --accent: #43d17f; --accent-2: #2bd06a; --accent-contrast: #06140c;
+  --accent-ink: #56e095; --live-ink: #56e095; --warn-ink: #e6c25e; --brand-fg: #06140c;
+  --accent-soft: rgba(67,209,127,.13); --accent-soft-border: rgba(67,209,127,.32); --accent-soft-text: #6fe6a0;
+  --live: #43d17f; --live-soft: rgba(67,209,127,.13); --live-border: rgba(67,209,127,.34);
+  --warn: #e0b24a; --warn-soft: rgba(224,178,74,.13); --warn-border: rgba(224,178,74,.34);
+  --code-bg: #060a06; --code-text: #b8f0cf;
+  --grid-line: #1c2a1c; --art-bg: #0c130c;
+  --core-top: #15231a; --core-left: #0c150f; --core-right: #111d15; --core-edge: #43d17f; --core-glow-o: .85;
+  --shadow-card: 0 1px 2px rgba(0,0,0,.45), 0 10px 30px rgba(0,0,0,.4);
+  --shadow-lg: 0 26px 60px rgba(0,0,0,.55);
+  --shadow-accent: 0 8px 26px rgba(67,209,127,.3); --shadow-accent-lg: 0 12px 34px rgba(67,209,127,.42);
+}
+
+/* ---------------------------------------------------------------------------
+   THEME 3 — DARK + GOLD / CYAN  (premium dark · amber + cyan · glass stack)
+   --------------------------------------------------------------------------- */
+[data-theme="t3"] {
+  --bg: #0c0e14; --surface: #14161f; --surface-2: #1b1e2a; --rail-bg: rgba(12,14,20,.85);
+  --text: #eef0f6; --text-2: #aab0c2; --text-3: #868ca0;
+  --border: #232634; --border-2: #313548;
+  --accent: #d4a24e; --accent-2: #1ca7b8; --accent-contrast: #161109;
+  --accent-ink: #e3b56a; --live-ink: #52c98a; --warn-ink: #e3b56a; --brand-fg: #161109;
+  --accent-soft: rgba(212,162,78,.13); --accent-soft-border: rgba(212,162,78,.32); --accent-soft-text: #e0b66a;
+  --live: #3fae73; --live-soft: rgba(63,174,115,.14); --live-border: rgba(63,174,115,.36);
+  --warn: #d4a24e; --warn-soft: rgba(212,162,78,.13); --warn-border: rgba(212,162,78,.34);
+  --code-bg: #090b11; --code-text: #d9e0ee;
+  --grid-line: #233047; --art-bg: #101219;
+  --core-top: #20242f; --core-left: #14161f; --core-right: #1a1d28; --core-edge: #d4a24e; --core-glow-o: .6;
+  --shadow-card: 0 1px 2px rgba(0,0,0,.5), 0 12px 34px rgba(0,0,0,.45);
+  --shadow-lg: 0 28px 66px rgba(0,0,0,.6);
+  --shadow-accent: 0 8px 26px rgba(212,162,78,.28); --shadow-accent-lg: 0 12px 34px rgba(212,162,78,.4);
+}
+[data-theme="t3"] .core .circuit { stroke: var(--accent-2); opacity: .5; }
+
+/* ---------------------------------------------------------------------------
+   THEME 4 — LIGHT + INDIGO / PURPLE
+   --------------------------------------------------------------------------- */
+[data-theme="t4"] {
+  --bg: #f6f7fc; --surface: #ffffff; --surface-2: #eef0f9; --rail-bg: rgba(255,255,255,.82);
+  --text: #16182a; --text-2: #525672; --text-3: #6c7188;
+  --border: #e6e8f3; --border-2: #d2d6ea;
+  --accent: #6d5ef0; --accent-2: #a855f7; --accent-contrast: #ffffff;
+  --accent-ink: #5446cc; --live-ink: #157a3e; --warn-ink: #9a3412; --brand-fg: #ffffff;
+  --accent-soft: rgba(109,94,240,.1); --accent-soft-border: rgba(109,94,240,.3); --accent-soft-text: #5446cc;
+  --live: #16a34a; --live-soft: rgba(22,163,74,.12); --live-border: rgba(22,163,74,.34);
+  --warn: #b45309; --warn-soft: rgba(180,83,9,.1); --warn-border: rgba(180,83,9,.34);
+  --code-bg: #16182a; --code-text: #d8d6f5;
+  --grid-line: #e0e3f3; --art-bg: #eef0f9;
+  --core-top: #efeeff; --core-left: #e3e1fb; --core-right: #ece9ff; --core-edge: #6d5ef0; --core-glow-o: .4;
+  --shadow-card: 0 1px 2px rgba(22,24,42,.04), 0 10px 26px rgba(22,24,42,.07);
+  --shadow-lg: 0 24px 56px rgba(22,24,42,.12);
+  --shadow-accent: 0 8px 22px rgba(109,94,240,.26); --shadow-accent-lg: 0 12px 30px rgba(109,94,240,.36);
+}
+[data-theme="t4"] .core .core-glow { fill: var(--accent-2); }
+
+/* ---------------------------------------------------------------------------
+   THEME 5 — LIGHT + GREEN / CIRCUIT  (primary/default · shield cluster)
+   --------------------------------------------------------------------------- */
+[data-theme="t5"] {
+  --bg: #f1f5f1; --surface: #ffffff; --surface-2: #e9f1ea; --rail-bg: rgba(255,255,255,.82);
+  --text: #14211a; --text-2: #46554c; --text-3: #5e6f64;
+  --border: #dde8df; --border-2: #c6d6c9;
+  --accent: #3fae73; --accent-2: #1ca7b8; --accent-contrast: #ffffff;
+  --accent-ink: #157a43; --live-ink: #157a43; --warn-ink: #8a5712; --brand-fg: #0e1b13;
+  --accent-soft: rgba(63,174,115,.12); --accent-soft-border: rgba(63,174,115,.3); --accent-soft-text: #157a43;
+  --live: #2f9e63; --live-soft: rgba(47,158,99,.14); --live-border: rgba(47,158,99,.4);
+  --warn: #b07a22; --warn-soft: rgba(176,122,34,.14); --warn-border: rgba(176,122,34,.4);
+  --code-bg: #0e1a13; --code-text: #c7efd8;
+  --grid-line: #cfe2d4; --art-bg: #e9f1ea;
+  --core-top: #eaf5ee; --core-left: #dcefe1; --core-right: #e6f3ea; --core-edge: #3fae73; --core-glow-o: .42;
+  --shadow-card: 0 1px 2px rgba(20,33,26,.04), 0 10px 26px rgba(20,33,26,.07);
+  --shadow-lg: 0 24px 56px rgba(20,33,26,.12);
+  --shadow-accent: 0 8px 22px rgba(63,174,115,.26); --shadow-accent-lg: 0 12px 30px rgba(63,174,115,.36);
+}
+
+/* theme switching is smooth where motion is allowed */
+@media (prefers-reduced-motion: no-preference) {
+  body, .surface, .card, .rail, .btn { transition: background-color var(--t-med) var(--ease), border-color var(--t-med) var(--ease), color var(--t-med) var(--ease); }
+}

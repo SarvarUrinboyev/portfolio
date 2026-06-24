@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sarvar Urinboyev — Portfolio mavzulari (5 ta)</title>
+  <meta name="description" content="Sarvar Urinboyev portfolio — bitta kontent, 5 ta mavzu. Har birini ko'ring.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;700&family=Manrope:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    a{color:inherit;text-decoration:none}
+    body{font-family:Manrope,system-ui,sans-serif;background:#0e1512;color:#e8f0ea;line-height:1.6;-webkit-font-smoothing:antialiased;min-height:100vh;padding:clamp(32px,7vw,96px) 20px}
+    .wrap{max-width:1100px;margin-inline:auto}
+    .mark{width:48px;height:48px;border-radius:12px;background:#3fae73;color:#fff;display:grid;place-items:center;font-family:Unbounded,sans-serif;font-weight:700;margin-bottom:24px}
+    h1{font-family:Unbounded,sans-serif;font-size:clamp(1.9rem,4vw,2.8rem);line-height:1.05;letter-spacing:-.02em}
+    h1 .g{color:#3fae73}
+    .lead{color:#9fb4a6;max-width:60ch;margin:14px 0 8px;font-size:1.05rem}
+    .note{font-family:JetBrains Mono,monospace;font-size:.8rem;color:#6f8576;margin-bottom:40px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+    .card{display:block;border:1px solid #213029;border-radius:20px;overflow:hidden;background:#121c17;transition:transform .25s cubic-bezier(.4,0,.2,1),border-color .25s,box-shadow .25s}
+    .card:hover{transform:translateY(-5px);border-color:#3fae73;box-shadow:0 20px 50px rgba(0,0,0,.45)}
+    .card:focus-visible{outline:3px solid #3fae73;outline-offset:3px}
+    .prev{height:150px;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
+    .prev .core{width:70px;height:70px;border-radius:14px;transform:rotate(45deg);box-shadow:0 10px 30px rgba(0,0,0,.3)}
+    .prev .bars{position:absolute;bottom:0;left:0;right:0;height:34px;display:flex;align-items:flex-end;gap:6px;padding:0 18px;opacity:.85}
+    .prev .bars i{flex:1;border-radius:3px 3px 0 0}
+    .meta{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 18px;border-top:1px solid #213029}
+    .meta .name{font-weight:600}
+    .meta .id{font-family:JetBrains Mono,monospace;font-size:.72rem;color:#6f8576}
+    .badge{font-family:JetBrains Mono,monospace;font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;color:#3fae73;border:1px solid rgba(63,174,115,.4);background:rgba(63,174,115,.12);padding:3px 8px;border-radius:6px}
+    .sw{display:flex;gap:5px;padding:0 18px 16px}
+    .sw i{width:22px;height:22px;border-radius:6px;border:1px solid rgba(255,255,255,.12)}
+    .go{font-family:JetBrains Mono,monospace;font-size:.78rem;color:#3fae73}
+    footer{margin-top:48px;font-family:JetBrains Mono,monospace;font-size:.75rem;color:#6f8576}
+    @media (prefers-reduced-motion:reduce){.card{transition:none}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="mark">SU</div>
+    <h1>Bitta portfolio, <span class="g">5 ta mavzu</span>.</h1>
+    <p class="lead">Bir xil kontent va tuzilma — faqat rang va his-tuyg'u farq qiladi. Har bir mavzuni ko'ring; almashtirgich har sahifada ham mavjud.</p>
+    <p class="note">// default / canonical: Theme 5 — Light + Green</p>
+    <div class="grid" id="grid"></div>
+    <footer>© Sarvar Urinboyev · single source of truth · CSS/SVG only · no WebGL</footer>
+  </div>
+  <script src="assets/js/content.js"></script>
+  <script>
+    (function () {
+      var T = window.CONTENT.themes;
+      var primary = window.CONTENT.meta.primaryTheme;
+      document.getElementById("grid").innerHTML = T.map(function (t) {
+        var bg = t.swatch[0], surf = t.swatch[1], acc = t.swatch[2];
+        var bars = [40, 70, 52, 88, 64].map(function (h) {
+          return '<i style="height:' + h + '%;background:' + acc + '"></i>';
+        }).join("");
+        var sw = t.swatch.map(function (c) { return '<i style="background:' + c + '"></i>'; }).join("");
+        return '<a class="card" href="index.html?theme=' + t.id + '" aria-label="' + t.name + ' mavzusini ochish">' +
+          '<div class="prev" style="background:' + bg + '">' +
+          '<div class="core" style="background:linear-gradient(135deg,' + acc + ',' + surf + ')"></div>' +
+          '<div class="bars">' + bars + '</div></div>' +
+          '<div class="meta"><span class="name">' + t.name + '</span>' +
+          (t.id === primary ? '<span class="badge">Default</span>' : '<span class="id">' + t.id + '</span>') + '</div>' +
+          '<div class="sw">' + sw + '<span style="margin-left:auto" class="go">Ochish ↗</span></div>' +
+          '</a>';
+      }).join("");
+    })();
+  </script>
+</body>
+</html>
