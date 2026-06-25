@@ -1,351 +1,56 @@
 <!doctype html>
 <html lang="uz">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Sarvar Urinboyev — AI, full-stack va mobil mahsulotlar muhandisi portfolio sahifasi."
-    />
-    <meta name="theme-color" content="#080a0d" />
-    <meta property="og:title" content="Sarvar Urinboyev — Senior Full-Stack & AI Engineer" />
-    <meta
-      property="og:description"
-      content="Production-minded AI, backend, web va mobil mahsulotlar portfolio sahifasi."
-    />
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://sarvarurinboyev.github.io/portfolio/" />
-    <title>Sarvar Urinboyev — Software & AI Engineer</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <div class="noise" aria-hidden="true"></div>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Sarvar Urinboyev — Senior Full-Stack, AI &amp; Security Engineer</title>
+  <meta name="description" content="Senior Full-Stack, AI & Security Engineer in Tashkent, Uzbekistan. Production multi-tenant SaaS, AI systems, e-commerce and real-time platforms — verified, security-first, shipped to live .uz products.">
+  <meta name="author" content="Sarvar Urinboyev">
+  <meta name="theme-color" content="#B9793A">
+  <link rel="canonical" href="https://sarvarurinboyev.github.io/portfolio/">
 
-    <header class="site-header">
-      <a class="brand" href="#top" aria-label="Bosh sahifa">
-        <span class="brand-mark">SU</span>
-        <span>Sarvar Urinboyev</span>
-      </a>
-      <nav aria-label="Asosiy navigatsiya">
-        <a href="#projects">Loyihalar</a>
-        <a href="#expertise">Yo‘nalishlar</a>
-        <a href="#security">Xavfsizlik</a>
-      </nav>
-      <a class="header-cta" href="https://github.com/SarvarUrinboyev" target="_blank" rel="noreferrer">
-        GitHub ↗
-      </a>
-    </header>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sarvar Urinboyev — Senior Full-Stack, AI & Security Engineer">
+  <meta property="og:description" content="Davlat-grade engineering dossier — production SaaS, AI systems and real-time platforms, verified and security-first.">
+  <meta property="og:image" content="https://sarvarurinboyev.github.io/portfolio/og-image.jpg">
+  <meta property="og:url" content="https://sarvarurinboyev.github.io/portfolio/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://sarvarurinboyev.github.io/portfolio/og-image.jpg">
 
-    <main id="top">
-      <section class="hero section">
-        <div class="hero-copy reveal">
-          <p class="eyebrow"><span class="status-dot"></span> Uzbekistan · Software & AI Engineer</p>
-          <h1>Murakkab g‘oyalarni <em>ishlaydigan</em> raqamli mahsulotga aylantiraman.</h1>
-          <p class="hero-lead">
-            AI tizimlari, ta’lim platformalari, e-commerce, retail avtomatizatsiyasi va
-            real-time mobil ilovalarni arxitekturadan productiongacha quraman.
-          </p>
-          <div class="hero-actions">
-            <a class="button primary" href="#projects">Tanlangan ishlar</a>
-            <a class="button ghost" href="https://github.com/SarvarUrinboyev/slopguard" target="_blank" rel="noreferrer">
-              Public kodni ko‘rish
-            </a>
-          </div>
-        </div>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
 
-        <aside class="hero-panel reveal delay-1" aria-label="Portfolio ko‘rsatkichlari">
-          <div class="terminal-bar">
-            <span></span><span></span><span></span>
-            <small>portfolio.snapshot</small>
-          </div>
-          <div class="metric-grid">
-            <div>
-              <strong>826</strong>
-              <span>AI mahsulotidagi unit test</span>
-            </div>
-            <div>
-              <strong>13</strong>
-              <span>ta’lim platformasidagi til</span>
-            </div>
-            <div>
-              <strong>6+</strong>
-              <span>mahsulot yo‘nalishi</span>
-            </div>
-            <div>
-              <strong>4</strong>
-              <span>asosiy platforma turi</span>
-            </div>
-          </div>
-          <div class="command-line">
-            <span>$</span> build --secure --tested --production-minded
-          </div>
-        </aside>
-      </section>
+  <!-- Fonts: Unbounded (display) · Manrope (body) · JetBrains Mono (mono) — non-render-blocking -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;700&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;700&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap"></noscript>
 
-      <section class="trust-strip" aria-label="Asosiy texnologiyalar">
-        <span>Python</span>
-        <span>TypeScript</span>
-        <span>Java / Spring</span>
-        <span>React / Next.js</span>
-        <span>React Native</span>
-        <span>PostgreSQL</span>
-        <span>Docker</span>
-        <span>AI / RAG</span>
-      </section>
+  <link rel="stylesheet" href="assets/css/dossier.css">
 
-      <section class="section projects" id="projects">
-        <div class="section-heading reveal">
-          <div>
-            <p class="eyebrow">Selected work / 2026</p>
-            <h2>Tanlangan loyihalar</h2>
-          </div>
-          <p>
-            Public repolar to‘liq ko‘rsatiladi. Tijoriy va proprietary tizimlarda esa
-            xavfsiz case study, arxitektura va tekshirilgan natijalar beriladi.
-          </p>
-        </div>
+  <script>
+    (function () {
+      try { if (localStorage.getItem("dossier-mode") === "dark") document.documentElement.setAttribute("data-mode", "dark"); } catch (e) {}
+      document.documentElement.className += " has-js";
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#projects">Asosiy mazmunga o'tish</a>
 
-        <article class="project featured reveal">
-          <div class="project-copy">
-            <div class="project-meta">
-              <span class="index">01</span>
-              <span class="badge public">Public source</span>
-            </div>
-            <h3>SlopGuard</h3>
-            <p class="project-tagline">
-              AI yordamida yozilgan kodlarda secret leak va litsenziya kamchiliklarini
-              CI bosqichida ushlaydigan zero-dependency GitHub Action va CLI.
-            </p>
-            <ul class="outcomes">
-              <li>Secret pattern skaneri va private-key aniqlash</li>
-              <li>LICENSE hamda SPDX header nazorati</li>
-              <li>13/13 test va yashil GitHub Actions pipeline</li>
-            </ul>
-            <div class="tech-row">
-              <span>Node.js</span><span>GitHub Actions</span><span>Security</span><span>CLI</span>
-            </div>
-            <a class="text-link" href="https://github.com/SarvarUrinboyev/slopguard" target="_blank" rel="noreferrer">
-              Reponi ochish <span>↗</span>
-            </a>
-          </div>
-          <div class="code-card" aria-label="SlopGuard terminal natijasi">
-            <div class="code-top"><span>CI / slopguard</span><span class="success">passed</span></div>
-            <pre><code><i>$</i> npx slopguard --path .
-
-slopguard — AI slop guard
-────────────────────────────
-<b>✓</b> S1  secrets          clear
-<b>✓</b> S5  license / SPDX   clear
-<b>✓</b> tests                13 passed
-
-No issues found.</code></pre>
-          </div>
-        </article>
-
-        <div class="project-grid">
-          <article class="project-card reveal">
-            <div class="project-visual ai-visual">
-              <div class="pulse"></div>
-              <span>AI</span>
-              <small>diagnostic intelligence</small>
-            </div>
-            <div class="card-body">
-              <div class="project-meta">
-                <span class="index">02</span>
-                <span class="badge private">Private source · Verified CI</span>
-              </div>
-              <h3>MexanikAI</h3>
-              <p>
-                O‘zbekiston avtomobillari uchun ko‘p tilli AI diagnostika yordamchisi:
-                simptomlardan tekshirish bosqichlari va ehtimoliy sabablarni chiqaradi.
-              </p>
-              <div class="proof">
-                <span><strong>826</strong> unit test</span>
-                <span><strong>11/11</strong> offline smoke</span>
-              </div>
-              <div class="tech-row">
-                <span>Python</span><span>FastAPI</span><span>LangGraph</span><span>pgvector</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card reveal delay-1">
-            <div class="project-visual screenshot">
-              <img src="assets/chemacademy.png" alt="ChemAcademy bosh sahifasi" />
-            </div>
-            <div class="card-body">
-              <div class="project-meta">
-                <span class="index">03</span>
-                <span class="badge private">Private source</span>
-              </div>
-              <h3>ChemAcademy</h3>
-              <p>
-                Web va mobil kimyo ta’limi, real 3D molekulalar, server-side baholash,
-                imtihon va tekshiriladigan sertifikatlar platformasi.
-              </p>
-              <div class="proof">
-                <span><strong>13</strong> til</span>
-                <span><strong>5</strong> curriculum yo‘nalishi</span>
-              </div>
-              <div class="tech-row">
-                <span>Next.js</span><span>Spring Boot</span><span>React Native</span><span>RDKit</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card reveal">
-            <div class="project-visual retail-visual">
-              <img src="assets/retail-platform.png" alt="" />
-              <div>
-                <span>Retail operations</span>
-                <strong>One control center</strong>
-              </div>
-            </div>
-            <div class="card-body">
-              <div class="project-meta">
-                <span class="index">04</span>
-                <span class="badge public">Public source</span>
-              </div>
-              <h3>SavdoPRO</h3>
-              <p>
-                Multi-tenant POS SaaS: kassa, ombor, qarzdorlik, IMEI/device lifecycle,
-                licensing, Click/Payme integratsiyalari va Electron desktop oqimlari.
-              </p>
-              <div class="proof">
-                <span><strong>307</strong> automated tests</span>
-                <span><strong>47</strong> Flyway migrations</span>
-              </div>
-              <div class="tech-row">
-                <span>Java 21</span><span>React</span><span>Electron</span><span>PostgreSQL</span>
-              </div>
-              <a class="text-link" href="https://github.com/SarvarUrinboyev/savdopro" target="_blank" rel="noreferrer">
-                Backend va web reponi ochish <span>↗</span>
-              </a>
-            </div>
-          </article>
-
-          <article class="project-card reveal delay-1">
-            <div class="project-visual commerce-visual">
-              <div class="orb one"></div><div class="orb two"></div>
-              <span>UZ</span>
-              <small>multi-vendor commerce</small>
-            </div>
-            <div class="card-body">
-              <div class="project-meta">
-                <span class="index">05</span>
-                <span class="badge private">Private source</span>
-              </div>
-              <h3>Marketplace Platform</h3>
-              <p>
-                O‘zbekiston bozori uchun multi-vendor e-commerce: to‘lovlar, nasiya,
-                fiskal chek, lokal yetkazib berish va to‘rt til.
-              </p>
-              <div class="tech-row">
-                <span>Next.js</span><span>Supabase</span><span>Redis</span><span>Payments</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card wide reveal">
-            <div class="mobility-map" aria-hidden="true">
-              <div class="route"></div>
-              <span class="pin start">A</span>
-              <span class="pin end">B</span>
-            </div>
-            <div class="card-body">
-              <div class="project-meta">
-                <span class="index">06</span>
-                <span class="badge contribution">Team contribution</span>
-              </div>
-              <h3>Real-time Mobility Platform</h3>
-              <p>
-                Yo‘lovchi va haydovchi mobil ilovalari, operator/admin panel,
-                Spring Boot backend, real-time tracking va buyurtma oqimlari.
-              </p>
-              <div class="proof">
-                <span><strong>2</strong> mobil ilova</span>
-                <span><strong>1</strong> admin panel</span>
-                <span><strong>1</strong> backend</span>
-              </div>
-              <div class="tech-row">
-                <span>React Native</span><span>Next.js</span><span>Spring Boot</span><span>WebSocket</span>
-              </div>
-              <a class="text-link" href="https://github.com/SarvarUrinboyev/tezgo-backend" target="_blank" rel="noreferrer">
-                Public backend reponi ochish <span>↗</span>
-              </a>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="section expertise" id="expertise">
-        <div class="section-heading reveal">
-          <div>
-            <p class="eyebrow">Capabilities</p>
-            <h2>Nimalarni olib kelaman</h2>
-          </div>
-        </div>
-        <div class="capability-grid">
-          <article class="reveal">
-            <span>01</span>
-            <h3>Product engineering</h3>
-            <p>Talab va g‘oyadan arxitektura, UI, backend, deployment va monitoringgacha.</p>
-          </article>
-          <article class="reveal delay-1">
-            <span>02</span>
-            <h3>Applied AI</h3>
-            <p>LLM orchestration, RAG, embeddings, multimodal oqimlar va ishonchli fallbacklar.</p>
-          </article>
-          <article class="reveal delay-2">
-            <span>03</span>
-            <h3>Quality & security</h3>
-            <p>Testlar, CI, secret nazorati, RBAC, audit trail va production xavfsizligi.</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="section security" id="security">
-        <div class="security-panel reveal">
-          <div>
-            <p class="eyebrow">Responsible disclosure</p>
-            <h2>Ko‘rsatish va himoya qilish o‘rtasida to‘g‘ri chegara.</h2>
-          </div>
-          <div class="security-copy">
-            <p>
-              Tijoriy va proprietary loyihalarning source code’i private saqlanadi.
-              Portfolio faqat xavfsiz screenshotlar, umumiy arxitektura va tekshirilgan
-              texnik natijalarni ko‘rsatadi.
-            </p>
-            <ul>
-              <li>Secret va credential’lar ommaga chiqarilmaydi</li>
-              <li>Real mijoz va operatsion ma’lumotlar ko‘rsatilmaydi</li>
-              <li>Private kod faqat nazoratli review orqali taqdim etiladi</li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <section class="section contact reveal">
-        <p class="eyebrow">Let’s build something useful</p>
-        <h2>Texnologiya odamlar hayotini soddalashtirishi kerak.</h2>
-        <p>Hamkorlik va texnik ko‘rib chiqish uchun GitHub orqali bog‘laning.</p>
-        <a class="button primary" href="https://github.com/SarvarUrinboyev" target="_blank" rel="noreferrer">
-          GitHub profilini ochish ↗
-        </a>
-      </section>
+  <div class="app">
+    <nav class="rail" id="rail" aria-label="Sahifa navigatsiyasi"></nav>
+    <main id="main">
+      <section id="home" aria-label="Bosh sahifa — Sarvar Urinboyev"></section>
+      <section id="projects" aria-label="Loyihalar — Verified Production Ledger"></section>
+      <section id="ai" aria-label="AI va LLM injiniring"></section>
+      <section id="skills" aria-label="Capability Matrix"></section>
+      <section id="standards" aria-label="Engineering Standards"></section>
+      <section id="contact" aria-label="Bog'lanish — Open Channel"></section>
     </main>
+  </div>
 
-    <footer>
-      <span>© 2026 Sarvar Urinboyev</span>
-      <span>Built with care in Uzbekistan.</span>
-    </footer>
-
-    <script src="script.js"></script>
-  </body>
+  <script defer src="assets/js/content.js"></script>
+  <script defer src="assets/js/render.js"></script>
+  <script defer src="assets/js/app.js"></script>
+</body>
 </html>
