@@ -104,7 +104,7 @@ window.CONTENT = {
       metrics: [{ v: "10", k: "analytical lenses" }],
       type: "Dashboard · Data-viz",
       media: { kind: "svg", art: "alphanexus" },
-      demo: null, // fill with the deployed alpha-nexus-dashboard URL once it returns 200
+      demo: { href: "https://sarvarurinboyev.github.io/alpha-nexus-demo/", label: "Live demo ↗", verified: true },
     },
     {
       id: "mixmobiles", n: "06", name: "Mix Mobiles",
